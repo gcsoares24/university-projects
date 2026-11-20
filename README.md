@@ -6,7 +6,6 @@ Index of projects developed during my academic path. Within each level, projects
 
 | Project | Stack | Description |
 |---|---|---|
-| tese *(private)* | Python | Master's thesis (dissertação) — work in progress. |
 | uni-TFD-Project *(private)* | Java | Tolerância a Faltas Distribuída (Distributed Fault Tolerance) — broadcast-based decentralised payment system tolerant to Byzantine nodes, group project. |
 | uni-RM-Project *(private)* | Python, Shell | Robôs Móveis (Mobile Robots) — control and perception experiments on physical robots (Thymio). |
 
@@ -26,7 +25,5 @@ Index of projects developed during my academic path. Within each level, projects
 | [uni-pword](https://github.com/gcsoares24/uni-pword) | Python | SO (Sistemas Operativos) — Operating Systems. Got 20/20. |
 | [uni-mastermind-bulls-and-cows](https://github.com/gcsoares24/uni-mastermind-bulls-and-cows) | Java | POO (Programação Orientada a Objetos) — Object-Oriented Programming. Got 18/20. |
 | [safeLevadas-2.0](https://github.com/gcsoares24/safeLevadas-2.0) | Python | Programação II project. Got 20/20. |
-| [ITW_exs](https://github.com/gcsoares24/ITW_exs) | HTML | Exercises from Introduction to Web Technologies. |
 | [ITW](https://github.com/gcsoares24/ITW) | JavaScript | Project for Introduction to Web Technologies. |
 | [birthPlan-1.0](https://github.com/gcsoares24/birthPlan-1.0) | Python | Programação I final project. Got 19.5/20. |
-| [Computer-Company](https://github.com/gcsoares24/Computer-Company) | C | Project made to analyze production data for a given month. |
