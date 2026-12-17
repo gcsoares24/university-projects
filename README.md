@@ -7,7 +7,7 @@ Index of projects developed during my academic path. Within each level, projects
 | Project | Stack | Course | Description |
 |---|---|---|---|
 | uni-TFD-Project *(private)* | Java | Distributed Fault Tolerance (TFD) | A decentralised payment system where a set of nodes replicate client account balances and stay correct even with Byzantine nodes present. Instead of consensus, it uses FIFO Byzantine reliable broadcast so each wallet can reconnect to any node without breaking its transaction order. Group project. |
-| uni-RM-Project *(private)* | Python, Shell | Mobile Robots (RM) | A multi-robot control system for a swarm of Thymio robots: detects ArUco tags to build a map of the arena, runs an exploration mission from a live GUI dashboard, and includes manual hardware tests for motors and LEDs over the Aseba API. |
+| [uni-RM-FaultyRobots](https://github.com/gcsoares24/uni-RM-FaultyRobots) | Python, Shell | Mobile Robots (RM) | A multi-robot control system with a Eventually Perfect (♦P) Failure Detector for a swarm of Thymio robots: detects ArUco tags to build a map of the arena, runs an exploration mission from a live GUI dashboard, expels bad actors/compromised, and includes manual hardware tests for motors and LEDs over the Aseba API. |
 
 ## Bachelor's
 
